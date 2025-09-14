@@ -1,6 +1,6 @@
 # Multi-Agent AI Research Platform Backend (Stateful Version)
 
-This project is a stateful FastAPI backend for a multi-agent AI system. It orchestrates multiple specialized AI agents for deep research, saves progress for each session, and uses a cloud-based OCR service for document ingestion.
+This project is a stateful FastAPI backend for a multi-agent AI system. It orchestrates multiple specialized AI agents for deep research, saves progress for each session, and uses a cloud-based OCR service and a RAG for any supporting document(ppt, doc, txt  files) for ingestion .
 
 ## Key Features
 
@@ -20,8 +20,8 @@ This project is a stateful FastAPI backend for a multi-agent AI system. It orche
 
 ```bash
 # Clone this project
-git clone <your-repo-url>
-cd multi_agent_research
+git clone https://github.com/FraanW/Agentic-Research-Tool.git
+cd Agentic-Research-Tool
 
 # Create and activate a virtual environment
 python -m venv venv
