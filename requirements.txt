@@ -1,0 +1,25 @@
+# requirements.txt
+fastapi
+uvicorn
+python-dotenv
+requests
+Pillow
+websockets
+python-multipart
+lark
+#pip install 
+fastapi 
+pypdf 
+langchain 
+langchain_huggingface 
+langchain_community 
+pydantic_settings 
+langchain_core 
+langchain_google_genai 
+langgraph 
+aiosqlite
+# pip install 
+langgraph-checkpoint-sqlite 
+sentence-transformers      
+python-docx
+python-pptx
